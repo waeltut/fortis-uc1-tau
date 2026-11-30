@@ -139,6 +139,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     ros-humble-ur \
     ros-humble-ur-client-library \
     ros-humble-ur-description \
+    ros-humble-orbbec-camera \
+    ros-humble-orbbec-description \
     && rm -rf /var/lib/apt/lists/*
 
 # -------------------------

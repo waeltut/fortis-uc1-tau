@@ -1,4 +1,0 @@
-[submodule "UR5e/OrbbecSDK_ROS2"]
-	path = UR5e/OrbbecSDK_ROS2
-	url = https://github.com/orbbec/OrbbecSDK_ROS2.git
-	branch = v2-main
