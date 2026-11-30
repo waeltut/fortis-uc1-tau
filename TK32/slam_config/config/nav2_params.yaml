@@ -4,10 +4,10 @@ amcl:
     use_sim_time: False     # Use for real-time
     set_initial_pose: true
     initial_pose:
-      x: -0.007     # MUR INITIAL POSE IN LEONARDOS MAP!
-      y: -0.032     #
+      x: 15.182068458342805    # MUR INITIAL POSE IN LEONARDOS MAP!
+      y: 34.90270403568163     #
       z: 0.0        #
-      yaw: -0.10127 #
+      yaw: 2.425 #
     alpha1: 0.05
     alpha2: 0.05
     alpha3: 0.05
@@ -146,8 +146,8 @@ controller_server:
     general_goal_checker:
       stateful: True
       plugin: "nav2_controller::SimpleGoalChecker"
-      xy_goal_tolerance: 0.10
-      yaw_goal_tolerance: 0.10
+      xy_goal_tolerance: 0.20
+      yaw_goal_tolerance: 0.20
     # ROS 2 Humble Nav2 MPPI controller.  The MiR is differential-drive.
     # Runtime dynamic footprint: /local_costmap/footprint (geometry_msgs/Polygon).
     # MPPI reads the local costmap's current footprint, not its published_footprint topic.
@@ -305,7 +305,7 @@ global_costmap:
           topic: /scan
           data_type: "LaserScan"
           clearing: True
-          marking: True
+          marking: False
           obstacle_max_range: 8.0
           obstacle_min_range: 0.0
           raytrace_max_range: 10.0

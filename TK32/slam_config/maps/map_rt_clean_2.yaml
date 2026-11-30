@@ -1,4 +1,4 @@
-mur_home: {x: 0.0, y: 0.0, yaw: 0.0}
+mur_home: {x: 15.1820785, y: 34.90270404, yaw: 2.425}
 image: map_rt_clean_2.pgm
 mode: trinary
 resolution: 0.05
